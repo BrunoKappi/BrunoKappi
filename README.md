@@ -16,7 +16,7 @@ My differentiator is the combination of modern full-stack engineering with indus
 - **[B.Link](https://blink.bkappi.com)** — URL shortener and link manager with analytics, custom links, QR codes and five languages.
 - **[VMS Monitor](https://github.com/BrunoKappi/vms-monitor)** — Open-source, self-hosted IP camera monitoring with ONVIF/RTSP, auto-discovery and PTZ control.
 - **[Bkappi Notes](https://notes.bkappi.com)** — Fast, clean note-taking app with real-time sync.
-- **[Kanban](https://github.com/BrunoKappi/kanban-board-manager-v2)** — Visual task and project management with boards, cards and subtasks.
+- **Kanban** — Visual task and project management with boards, cards and subtasks.
 
 More projects and case studies at **[portfolio.bkappi.com](https://portfolio.bkappi.com)**.
 
