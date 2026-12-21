@@ -47,7 +47,7 @@ More projects and case studies at **[portfolio.bkappi.com](https://portfolio.bka
 ## 📫 Contact
 
 - Portfolio: [portfolio.bkappi.com](https://portfolio.bkappi.com)
-- Blog: [bkappi.com](https://bkappi.com)
+- Blog: [blog.bkappi.com](https://blog.bkappi.com)
 - LinkedIn: [linkedin.com/in/brunokappi](https://www.linkedin.com/in/brunokappi/)
 - Email: [bruno@bkappi.com](mailto:bruno@bkappi.com)
 
