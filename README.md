@@ -13,10 +13,12 @@ My differentiator is the combination of modern full-stack engineering with indus
 
 ## 🚀 Featured projects
 
-- **[B.Link](https://blink.bkappi.com)** — URL shortener and link manager with analytics, custom links, QR codes and five languages.
-- **[VMS Monitor](https://github.com/BrunoKappi/vms-monitor)** — Open-source, self-hosted IP camera monitoring with ONVIF/RTSP, auto-discovery and PTZ control.
-- **[Bkappi Notes](https://notes.bkappi.com)** — Fast, clean note-taking app with real-time sync.
-- **Kanban** — Visual task and project management with boards, cards and subtasks.
+Selected work, in the same spirit as my [portfolio](https://portfolio.bkappi.com):
+
+- **[B.Link](https://blink.bkappi.com)** — URL shortener and link manager with Google and anonymous authentication, analytics, QR codes and five languages. React, TypeScript, Node.js, Firebase.
+- **Travel Dashboard Europe 2026** — Dashboard built to organize a 29-day trip across 8 European countries, consolidating schedules, stays, transport and city itineraries. React, TypeScript, Vite.
+- **Kanban** — Visual task management platform with drag-and-drop, customization and board sharing. React, TypeScript, Node.js, Redux.
+- **One Guitar** — Assistive technology for teaching guitar rhythm to people without upper limbs. 1st Place in Engineering at FEBRACE 2019 (USP), with Insper highlight.
 
 More projects and case studies at **[portfolio.bkappi.com](https://portfolio.bkappi.com)**.
 
