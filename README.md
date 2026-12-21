@@ -1,135 +1,54 @@
-<h1 align="left">Hi 👋, I'm Bruno Kappi</h1>
-<h4 align="left">I'm a Systems Analyst and web developer. I have 7 years of experience in Web Development. 5 years in Industrial Automation, which allowed me to become a highly qualified professional in both areas. I completed three degrees: Electronics Technician , Systems Analysis and Development and Process Management. My work experience includes developing, maintaining, improving and managing information systems projects and MES Systems. I Am also proficient in web development, with extensive knowledge of languages such as ReactJS, NodeJS, HTML, CSS, PHP, JavaScript, typescript, tailwindcss, among others. I live in Novo Hamburgo, RS, Brazil.</h4>
+<h1 align="center">Hi 👋, I'm Bruno Kappi</h1>
 
-- 👨‍💻 All of my projects are available at [portfolio.bkappi.com](portfolio.bkappi.com)
+<h3 align="center">Senior Full-Stack Software Engineer & Systems Analyst</h3>
 
-- 📝 I regularly write articles on [blog.bkappi.com](blog.bkappi.com)
+<p align="center">
+  React · TypeScript · Node.js · .NET · MES / AVEVA · SAP &amp; PIMS integrations<br>
+  Novo Hamburgo, RS, Brazil · Remote · UTC-3
+</p>
 
-- 📫 How to reach me **bruno@bkappi.com**
+I build full-stack web platforms and industrial systems that operations teams rely on every day. I have been developing web applications since 2017 and working with industrial automation and MES since 2019, across the full lifecycle: requirements, architecture, development, integration, deployment and production support.
 
-- 📄 Know about my experiences [portfolio.bkappi.com](portfolio.bkappi.com)
+My differentiator is the combination of modern full-stack engineering with industrial software: MES platforms, enterprise integration with SAP, historians and plant-floor systems, and maintainable architectures designed for long-term operation.
 
+## 🚀 Featured projects
 
-<div align="center">
-  <a href="https://www.instagram.com/brunokappi" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="brunokappidematos2@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/brunokappi/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="wa.me/5551994635740" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="whatsapp logo"  />
-  </a>
-  <a href="https://www.youtube.com/channel/UCi1vgKgBELQVsM9SSr_lAhQ" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-</div>
+- **[B.Link](https://blink.bkappi.com)** — URL shortener and link manager with analytics, custom links, QR codes and five languages.
+- **[VMS Monitor](https://github.com/BrunoKappi/vms-monitor)** — Open-source, self-hosted IP camera monitoring with ONVIF/RTSP, auto-discovery and PTZ control.
+- **[Bkappi Notes](https://notes.bkappi.com)** — Fast, clean note-taking app with real-time sync.
+- **[Kanban](https://github.com/BrunoKappi/kanban-board-manager-v2)** — Visual task and project management with boards, cards and subtasks.
 
+More projects and case studies at **[portfolio.bkappi.com](https://portfolio.bkappi.com)**.
 
-###
+## 🛠️ Technologies
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=brunokappi&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=brunokappi&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+**Frontend:** React · TypeScript · Next.js · Vite · Tailwind CSS
 
-###
+**Backend:** Node.js · Express · C# · .NET / ASP.NET Core · REST APIs · Docker
 
-###
+**Databases:** SQL Server · Oracle · MongoDB · Firestore
 
-<h2 align="center">Technologies and Languages</h2>
-
-###
-
-<br clear="both">
+**Industrial & MES:** AVEVA System Platform · InTouch · OMI · AVEVA MES · Historian · OPC UA · SAP integration via TIBCO / SAP PI
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js" height="70" alt="javascript logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=html" height="70" alt="html5 logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=css" height="70" alt="css3 logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=py" height="70" alt="python logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=c" height="70" alt="c logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=cpp" height="70" alt="cplusplus logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=java" height="70" alt="java logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=androidstudio" height="70" alt="androidstudio logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=cs" height="70" alt="csharp logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="70" alt="dot-net logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=eclipse" height="70" alt="eclipseide logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=figma" height="70" alt="figma logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="70" alt="firebase logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=git" height="70" alt="git logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=github" height="70" alt="github logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=jquery" height="70" alt="jquery logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=netlify" height="70" alt="netlify logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="70" alt="mysql logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="70" alt="mongodb logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=postman" height="70" alt="postman logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=react" height="70" alt="react logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=redux" height="70" alt="redux logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=ts" height="70" alt="typescript logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=vite" height="70" alt="vite logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="70" alt="vscode logo"  />
-  <img width="10" />
-  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" height="70" alt="microsoftsqlserver logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=arduino" height="70" alt="arduino logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=angular" height="70" alt="angularjs logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=heroku" height="70" alt="heroku logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="70" alt="nextjs logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=php" height="70" alt="php logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="70" alt="powershell logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=sqlite" height="70" alt="sqlite logo"  />
-  <img width="10" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="70" alt="tailwindcss logo"  />
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,vite,tailwind,nodejs,cs,dotnet,docker,mongodb,firebase,git,github" height="48" alt="Core technologies" />
 </div>
 
-###
+## 🎓 Education & certifications
 
+- Postgraduate Specialization in Software Engineering — PUC Minas (in progress, expected 2027)
+- Technologist degree in Systems Analysis and Development — Unisinos
+- Technologist degree in Business Processes — UNINTER
+- Electronics Technician — Fundação Liberato
+- AVEVA certifications: System Platform, InTouch, OMI, MES Performance, Operations and Quality
 
-###
+## 📫 Contact
 
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/brunokappi/brunokappi/output/snake.svg" alt="Snake animation" />
-
-###
+- Portfolio: [portfolio.bkappi.com](https://portfolio.bkappi.com)
+- Blog: [bkappi.com](https://bkappi.com)
+- LinkedIn: [linkedin.com/in/brunokappi](https://www.linkedin.com/in/brunokappi/)
+- Email: [bruno@bkappi.com](mailto:bruno@bkappi.com)
 
 <div align="center">
-  <img src="https://profile-counter.glitch.me/brunokappi/count.svg?"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=BrunoKappi&show_icons=true&theme=default&hide_border=true" height="150" alt="GitHub stats" />
 </div>
-
-###
-
